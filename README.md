@@ -1,10 +1,10 @@
 # Prelim Lab 02: Advanced Object-Oriented Programming and Robustness
 
-Clean Water Treatment Plant
+# Clean Water Treatment Plant
 
-Name: Clarens Lerwin S. Villalino
-Course: BSIT 3.2
-Subject: ITELEC2
+**Name:** Clarens Lerwin S. Villalino
+**Course:** BSIT 3.2
+**Subject:** IT ELECTIVE 2
 
 ## Project Description
 
