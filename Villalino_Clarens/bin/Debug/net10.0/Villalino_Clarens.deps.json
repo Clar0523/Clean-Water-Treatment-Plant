@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Villalino_Clarens/1.0.0": {
+        "runtime": {
+          "Villalino_Clarens.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Villalino_Clarens/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

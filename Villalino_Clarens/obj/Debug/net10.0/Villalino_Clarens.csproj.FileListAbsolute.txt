@@ -1,0 +1,14 @@
+C:\Villalino_Clarens\bin\Debug\net10.0\Villalino_Clarens.exe
+C:\Villalino_Clarens\bin\Debug\net10.0\Villalino_Clarens.deps.json
+C:\Villalino_Clarens\bin\Debug\net10.0\Villalino_Clarens.runtimeconfig.json
+C:\Villalino_Clarens\bin\Debug\net10.0\Villalino_Clarens.dll
+C:\Villalino_Clarens\bin\Debug\net10.0\Villalino_Clarens.pdb
+C:\Villalino_Clarens\obj\Debug\net10.0\Villalino_Clarens.GeneratedMSBuildEditorConfig.editorconfig
+C:\Villalino_Clarens\obj\Debug\net10.0\Villalino_Clarens.AssemblyInfoInputs.cache
+C:\Villalino_Clarens\obj\Debug\net10.0\Villalino_Clarens.AssemblyInfo.cs
+C:\Villalino_Clarens\obj\Debug\net10.0\Villalino_Clarens.csproj.CoreCompileInputs.cache
+C:\Villalino_Clarens\obj\Debug\net10.0\Villalino_Clarens.dll
+C:\Villalino_Clarens\obj\Debug\net10.0\refint\Villalino_Clarens.dll
+C:\Villalino_Clarens\obj\Debug\net10.0\Villalino_Clarens.pdb
+C:\Villalino_Clarens\obj\Debug\net10.0\Villalino_Clarens.genruntimeconfig.cache
+C:\Villalino_Clarens\obj\Debug\net10.0\ref\Villalino_Clarens.dll
