@@ -3,7 +3,9 @@
 # Clean Water Treatment Plant
 
 **Name:** Clarens Lerwin S. Villalino
+
 **Course:** BSIT 3.2
+
 **Subject:** IT ELECTIVE 2
 
 ## Project Description
